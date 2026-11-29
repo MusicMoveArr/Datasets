@@ -1,3 +1,10 @@
+Update 2026-11-29:
+I noticed that lately the API's for Tidal, Deezer, Soundcloud, LastFM stopped working, not sure why, mostly from what I can tell is that their API's error
+Update on the exports:
+I was before using a shell script and triggers on all the tables to capture the changes
+Now I moved on to finally a better solution is to capture WAL-changes from postgres, saving me unnecessary diskspace usage and performance loss by all these triggers
+Must you hit issues from now on, let me know
+
 From here on out, I'm planning to provide incremental updates, downloading, extracting etc costs everyone time and effort
 
 Not only do you need to maybe dump tables or something to push back in the new data, but extracting, waiting maybe a few hours just inserting the data
